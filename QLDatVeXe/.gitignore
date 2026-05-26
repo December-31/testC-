@@ -1,5 +1,16 @@
-bin/
-obj/
+# Visual Studio
 .vs/
 *.user
 *.suo
+*.userosscache
+*.sln.docstates
+
+# Build & Output
+bin/
+obj/
+
+# User-specific settings
+appsettings.Development.json
+
+# Dependencies
+node_modules/
